@@ -1,4 +1,4 @@
-Welcome to the apo-semestral wiki!
+Welcome to the apo-semestral wiki! All of the info about this project in one place!
 
 ## Table Of Contents
 - [About the project](https://github.com/vgeffer/apo-semestral/wiki/About-the-project)
